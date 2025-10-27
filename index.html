@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SaluteViva - Dott.ssa Sabrina Ballato</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #2a9d8f; color: white; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav ul li { margin: 10px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+        section { padding: 40px 20px; border-bottom: 1px solid #eee; }
+        h2 { color: #2a9d8f; }
+        .btn { background: #e76f51; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 10px; }
+        form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; }
+        form button { background: #2a9d8f; color: white; padding: 10px 20px; border: none; border-radius: 5px; }
+        footer { background: #264653; color: white; text-align: center; padding: 20px; }
+        .social-icons a { margin: 0 10px; color: white; text-decoration: none; font-size: 20px; }
+    </style>
+
+    <!-- 🔧 WHATSAPP CHAT WIDGET -->
+    <style>
+        .whatsapp-chat {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-chat:hover {
+            transform: scale(1.1);
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+    <!-- 🔚 FINE WHATSAPP WIDGET -->
+
+</head>
+<body>
+
+<header>
+    <h1>SaluteViva - Dott.ssa Sabrina Ballato</h1>>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#chi-siamo">Chi siamo</a></li>
+            <li><a href="#ordina">Ordina e Ritira</a></li>
+            <li><a href="#consegna">Consegna</a></li>
+            <li><a href="#consiglio">Consiglio del farmacista</a></li>
+            <li><a href="#offerte">Offerte</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Benvenuti in SaluteViva</h2>
+    <p>Ordina online, ritira in sede o ricevi a casa. Offerte stagionali e consigli del farmacista.</p>
+    <a href="#ordina" class="btn">Ordina ora</a>
+    <a href="#offerte" class="btn">Scopri le offerte</a>
+    <a href="https://wa.me/391234567890" class="btn">WhatsApp</a>
+</section>
+
+<section id="chi-siamo">
+    <h2>Chi siamo</h2>
+    <p>Siamo una parafarmacia dedicata al benessere, con prodotti selezionati e consulenza personalizzata.</p>
+</section>
+
+<section id="ordina">
+    <h2>Ordina e Ritira</h2>
+    <p>Seleziona i tuoi prodotti, scegli la sede per il ritiro o richiedi la consegna a domicilio.</p>
+</section>
+
+<section id="consegna">
+    <h2>Consegna a domicilio</h2>
+    <p>Servizio disponibile per chi non può ritirare. Consegna rapida e sicura.</p>
+</section>
+
+<section id="consiglio">
+    <h2>Chiedi consigli al farmacista</h2>
+    <p>Hai dubbi su un prodotto o sintomo? Scrivici e ti risponderemo entro 24 ore.</p>
+    <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="domanda">La tua domanda:</label>
+        <textarea id="domanda" name="domanda" rows="4" required></textarea>
+
+        <button type="submit">Invia richiesta</button>
+    </form>
+    <p>Oppure contattaci su <a href="https://wa.me/391234567890">WhatsApp</a></p>
+</section>
+
+<section id="offerte">
+    <h2>Offerte stagionali</h2>
+    <ul>
+        <li>Kit Immunità -20%</li>
+        <li>Solari naturali -15%</li>
+        <li>Promo autunno: 3x2 su integratori</li>
+    </ul>
+</section>
+
+<section id="blog">
+    <h2>Consigli del farmacista</h2>
+    <p>Leggi i nostri articoli su salute, benessere e prodotti naturali.</p>
+</section>
+
+<section id="contatti">
+    <h2>Contattaci</h2>
+    <p>📍 Via Roma 123, Roma<br>📞 06 1234567<br>📱 <a href="https://wa.me/391234567890">WhatsApp</a></p>
+    <p>Seguici su 
+        <a href="https://instagram.com/saluteviva">Instagram</a> e 
+        <a href="https://facebook.com/saluteviva">Facebook</a>
+    </p>
+    <div class="social-icons">
+        <a href="https://facebook.com/saluteviva">📘</a>
+        <a href="https://instagram.com/saluteviva">📸</a>
+        <a href="https://wa.me/391234567890">💬</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 SaluteViva - Dott.ssa Sabrina Ballato - Tutti i diritti riservati</p>
+</footer>
+
+<!-- PULSANTE WHATSAPP FLUTTUANTE -->
+<a href="https://wa.me/391234567890?text=Ciao,%20ho%20bisogno%20di%20informazioni" class="whatsapp-chat" target="_blank">
+    💬 Chat
+</a>
+
+</body>
+</html>
